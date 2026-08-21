@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niğde Bit Pazarı</title>
+<meta name="description" content="Niğde'de aylık olarak düzenlenmesi planlanan ikinci el ve bit pazarı projesi.">
+<style>
+:root{--bg:#f7f1e6;--ink:#28241f;--muted:#746d63;--card:#fffaf2;--accent:#895b39;--gold:#c99d68;--line:#e7dac7}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;background:#fffaf2eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:14px 6%}
+.logo{font-weight:800;letter-spacing:.3px}.links{display:flex;gap:22px}.links a{color:var(--ink);text-decoration:none;font-size:14px}
+.hero{min-height:92vh;padding:140px 7% 80px;display:grid;place-items:center;text-align:center;background:linear-gradient(#241b12aa,#241b1266),url('https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-box{max-width:850px;color:white;animation:rise 1s ease both}.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:13px}.hero h1{font:700 clamp(48px,8vw,92px Georgia,serif);margin:12px 0}.hero p{font-size:20px;max-width:650px;margin:0 auto 30px}
+.btn{display:inline-block;padding:13px 21px;border-radius:999px;text-decoration:none;margin:5px;font-weight:700}.primary{background:white;color:#342519}.secondary{border:1px solid #ffffffaa;color:white}
+section{padding:90px 7%;max-width:1200px;margin:auto}h2{font:700 clamp(34px,5vw,55px) Georgia,serif;margin:0 0 12px} .intro{color:var(--muted);max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:35px}.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:25px;transition:.3s;opacity:0;transform:translateY(22px)}.card.show{opacity:1;transform:none}.card:hover{transform:translateY(-7px);box-shadow:0 18px 45px #563b1b14}.icon{font-size:30px}.number{font-size:42px;font-weight:800;color:var(--accent)}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:30px}.gallery img{width:100%;height:240px;object-fit:cover;border-radius:20px;transition:.4s}.gallery img:first-child{height:492px;grid-row:span 2}.gallery img:hover{transform:scale(1.025)}
+.route{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:35px 0}.stop{background:var(--card);padding:18px 24px;border:1px solid var(--line);border-radius:18px;font-weight:700}.arrow{font-size:28px;color:var(--accent)}
+.cta{max-width:none;background:#2d241c;color:white;text-align:center;padding:90px 7%}.cta p{color:#ded4c8}.cta a{background:#f5eadb;color:#2d241c}
+footer{padding:35px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);color:var(--muted)}footer a{color:var(--accent);font-weight:700;text-decoration:none}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.links{display:none}.hero{min-height:88vh}.gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{height:240px;grid-column:span 2;grid-row:auto}.hero p{font-size:17px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">🧺 Niğde Bit Pazarı</div><div class="links"><a href="#proje">Proje</a><a href="#amac">Amaç</a><a href="#urunler">Ürünler</a><a href="#ulasim">Ulaşım</a><a href="#iletisim">Instagram</a></div></nav>
+
+<header class="hero">
+<div class="hero-box">
+<div class="eyebrow">Aylık ikinci el & bit pazarı</div>
+<h1>Eski eşyalar,<br>yeni keşifler.</h1>
+<p>Niğde'de ikinci el eşyaların, antikaların, kitapların ve koleksiyon ürünlerinin buluşacağı yeni bir pazar deneyimi.</p>
+<a class="btn primary" href="#proje">Projeyi Keşfet</a>
+<a class="btn secondary" href="https://www.instagram.com/11attax?igsi=MWdobTBoajFsdW1tMQ==" target="_blank" rel="noopener">Instagram'dan Ulaş</a>
+</div>
+</header>
+
+<section id="proje">
+<h2>Proje Hakkında</h2><p class="intro">Salı Pazarı alanının, mevcut kullanım günleri dışında ayda bir kez ikinci el ve bit pazarı etkinliği için kullanılması planlanıyor.</p>
+<div class="grid">
+<div class="card"><div class="icon">📍</div><h3>Konum</h3><p>Salı Pazarı Alanı<br>Derbent Kavşağı civarı, Niğde</p></div>
+<div class="card"><div class="icon">📅</div><h3>İlk Planlanan Tarih</h3><p>18 Ekim 2026<br>Pazar</p></div>
+<div class="card"><div class="icon">🕗</div><h3>Saat</h3><p>08:00 – 18:00</p></div>
+<div class="card"><div class="icon">🛍️</div><h3>Kapasite</h3><p>Başlangıçta 150 tezgâh</p></div>
+<div class="card"><div class="icon">📐</div><h3>Alan</h3><p>Yaklaşık 1.970 m²</p></div>
+</div>
+</section>
+
+<section id="amac">
+<h2>Bu Pazar Neden Var?</h2><p class="intro">Projenin temel hedefi ikinci el kültürünü düzenli, güvenli ve sosyal bir ortamda geliştirmek.</p>
+<div class="grid">
+<div class="card"><div class="icon">♻️</div><h3>Yeniden Kullanım</h3><p>İkinci el eşyaların yeniden ekonomiye kazandırılması ve israfın azaltılması.</p></div>
+<div class="card"><div class="icon">💰</div><h3>Uygun Alışveriş</h3><p>Vatandaşlar ve yerel esnaf için düşük maliyetli alışveriş imkânı.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Sosyalleşme</h3><p>Mahalle ve şehir sakinleri için düzenli bir buluşma alanı.</p></div>
+<div class="card"><div class="icon">🏙️</div><h3>Şehre Değer</h3><p>Niğde'ye yeni bir yerel cazibe noktası kazandırılması.</p></div>
+</div>
+</section>
+
+<section id="urunler">
+<h2>Pazarda Neler Bulabilirsin?</h2><p class="intro">İkinci el ve koleksiyon kültürünün farklı parçalarını keşfet.</p>
+<div class="grid">
+<div class="card"><div class="icon">🏺</div><h3>Antika</h3><p>Geçmişten günümüze ulaşan ilginç ve nostaljik parçalar.</p></div>
+<div class="card"><div class="icon">📚</div><h3>Kitap</h3><p>İkinci el kitaplar ve farklı koleksiyonlar.</p></div>
+<div class="card"><div class="icon">🧸</div><h3>Koleksiyon</h3><p>Hobi ve koleksiyon meraklılarına yönelik ürünler.</p></div>
+<div class="card"><div class="icon">📻</div><h3>Nostalji</h3><p>Eski eşyalar ve geçmişten izler taşıyan ürünler.</p></div>
+</div>
+<p class="intro" style="margin-top:22px">Not: Gıda ve ruhsata tabi ürünler proje kapsamı dışındadır.</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=1000&q=80" alt="Eski kitaplar">
+<img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=800&q=80" alt="Nostaljik eşyalar">
+<img src="https://images.unsplash.com/photo-1577083288073-40892c0860a4?auto=format&fit=crop&w=800&q=80" alt="Koleksiyon">
+<img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Eski fotoğraf makinesi">
+</div>
+</section>
+
+<section>
+<h2>Ek Hizmetler</h2>
+<div class="grid">
+<div class="card"><div class="icon">☕</div><h3>Çay & Kahve</h3><p>Etkinlik alanında çay-kahve büfesi kurulması planlanıyor.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Ürün Deneme Noktası</h3><p>İkinci el elektrikli ürünlerin çalışıp çalışmadığının kontrol edilebilmesi için priz/elektrik noktası talep ediliyor.</p></div>
+</div>
+</section>
+
+<section id="ulasim">
+<h2>Ulaşım</h2><p class="intro">Etkinlik gününde ulaşımın kolaylaştırılması amacıyla ücretsiz elektrikli otobüs hattının güzergâhının genişletilmesi talep ediliyor.</p>
+<div class="route"><div class="stop">🚌 Derbent Mezarlığı</div><div class="arrow">→</div><div class="stop">🛍️ Salı Pazarı</div></div>
+<p class="intro">Bu güzergâh proje kapsamında belediyeden talep edilen etkinlik günü düzenlesidir; kesinleşmiş bir ulaşım hizmeti olarak değerlendirilmemelidir.</p>
+</section>
+
+<section>
+<h2>Güvenli ve Düzenli Bir Pazar</h2>
+<div class="grid">
+<div class="card"><div class="icon">🚪</div><h3>Acil Çıkış</h3><p>Geçiş yolları ve acil çıkışların açık tutulması.</p></div>
+<div class="card"><div class="icon">🧯</div><h3>Yangın Güvenliği</h3><p>Etkinlik boyunca yangın güvenliği kurallarına uyulması.</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Denetim</h3><p>Belediye zabıtasının denetimine açık düzenli organizasyon.</p></div>
+<div class="card"><div class="icon">🧹</div><h3>Temizlik</h3><p>Etkinlik sonrasında alanın temiz ve düzenli bırakılması.</p></div>
+</div>
+</section>
+
+<section class="cta" id="iletisim">
+<h2>Niğde'de yeni bir pazar kültürü başlıyor.</h2>
+<p>Eski eşyalar, yeni hikâyeler, yeni keşifler.</p>
+<a class="btn" href="https://www.instagram.com/11attax?igsi=MWdobTBoajFsdW1tMQ==" target="_blank" rel="noopener">📸 Instagram'dan Ulaş</a>
+</section>
+
+<footer><div><strong>Niğde Bit Pazarı</strong><br>Aylık ikinci el ve bit pazarı projesi</div><div><a href="https://www.instagram.com/11attax?igsi=MWdobTBoajFsdW1tMQ==" target="_blank" rel="noopener">Instagram ↗</a></div></footer>
+<script>
+const cards=document.querySelectorAll('.card');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+cards.forEach((c,i)=>{c.style.transitionDelay=(i%4)*70+'ms';io.observe(c)});
+</script>
+</body></html>
+
